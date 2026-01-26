@@ -1,115 +1,57 @@
 ---
 ---
 
-@string{aps = {American Physical Society,}}
-
-@book{einstein1920relativity,
-  title={Relativity: the Special and General Theory},
-  author={Einstein, Albert},
-  year={1920},
-  publisher={Methuen & Co Ltd},
-  html={relativity.html}
-}
-
-@book{einstein1956investigations,
-  bibtex_show={true},
-  title={Investigations on the Theory of the Brownian Movement},
-  author={Einstein, Albert},
-  year={1956},
-  publisher={Courier Corporation},
-  preview={brownian-motion.gif}
-}
-
-@article{einstein1950meaning,
-  abbr={AJP},
-  bibtex_show={true},
-  title={The meaning of relativity},
-  author={Einstein, Albert and Taub, AH},
-  journal={American Journal of Physics},
-  volume={18},
-  number={6},
-  pages={403--404},
-  year={1950},
-  publisher={American Association of Physics Teachers}
-}
-
-@article{PhysRev.47.777,
-  abbr={PhysRev},
-  title={Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author={Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract={In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal={Phys. Rev.},
-  location={New Jersey},
-  volume={47},
-  issue={10},
-  pages={777--780},
-  numpages={0},
-  year={1935},
-  month={May},
-  publisher=aps,
-  doi={10.1103/PhysRev.47.777},
-  url={http://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html={https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf={example_pdf.pdf},
-  altmetric={248277},
-  dimensions={true},
-  google_scholar_id={qyhmnyLat1gC},
-  video={https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info={. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation={* Example use of superscripts<br>† Albert Einstein},
+@misc{replay,
+  title={How Omniscient Debuggers Impact Debugging Behavior},
+  author={Ruochen Wang and Thomas D. LaToza},
+  year={2025},
+  abbr={VL/HCC},
   selected={true},
-  inspirehep_id = {3255}
+  ieee={https://ieeexplore.ieee.org/document/11303480},
+  PDF={VLHCC25-omniscient-debugging.pdf},
+  abstract={Debugging is an essential yet often tedious part of
+the software development process. Omniscient debuggers have
+long aimed to make debugging easier by recording execution
+traces, enabling more direct debugging interactions. Although the
+concept of omniscient debugging has been explored extensively in
+research, it has seen limited adoption in industry until recently.
+The emergence of new commercial tools like Replay presents an
+opportunity to reevaluate the impact of omniscient debugging. In
+this paper, we conducted a controlled experiment with 20 participants
+with a commercial omniscient debugger, Replay, and a traditional
+debugger, Chrome DevTools. We investigated whether the
+omniscient debugger improved developer productivity and how it
+influenced debugging behavior. We coded developers’ navigation,
+rerun, and runtime value collection behaviors and summarized
+their debugging strategies. Our results show that developers with
+the omniscient debugger were not more successful or faster than
+those using the traditional debugger. Omniscient debugger users
+reran the program less, but there was no significant difference
+in the number of files or functions they explored or the number
+of runtime values they collected. Omniscient debugger users
+faced navigation and runtime value collection challenges, which
+may have hindered their effectiveness. Our results suggest that
+commercial omniscient debuggers must include more of the
+high-level support for interacting with traces found in research
+prototypes to successfully help developers in debugging tasks.},
 }
 
-@article{einstein1905molekularkinetischen,
-  title={{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author={Einstein, A.},
-  journal={Annalen der physik},
-  volume={322},
-  number={8},
-  pages={549--560},
-  year={1905},
-  publisher={Wiley Online Library}
-}
+@misc{revis,
+  title={REVIS: An Error Visualization Tool for Rust},
+  author={Ruochen Wang and Molly Maclaren and Michael Coblenz},
+  year={2023},
 
-@article{einstein1905movement,
-  abbr={Ann. Phys.},
-  title={Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author={Einstein, A.},
-  journal={Ann. Phys.},
-  volume={17},
-  pages={549--560},
-  year={1905}
+  abbr={HATRA},
+  arxiv={2309.06640},
+  selected={true},
+  abstract={Rust is a programming language that uses a concept of ownership to guarantee memory safety without the
+use of a garbage collector. However, some error messages related to ownership can be difficult to understand
+and fix, particularly those that depend on value lifetimes. To help developers fix lifetime-related errors, we
+developed REVIS, a VSCode extension that visualizes lifetime-related Rust compiler errors. We describe the
+design and implementation of the VSCode extension, along with a preliminary evaluation of its efficacy for
+student learners of Rust. Although the number of participants was too low to enable evaluation of the efficacy
+of REVIS, we gathered data regarding the prevalence and time to fix the compiler errors that the participants
+encountered.},
 }
+  code={https://github.com/weirane/vscode-revis},
 
-@article{einstein1905electrodynamics,
-  title={On the electrodynamics of moving bodies},
-  author={Einstein, A.},
-  year={1905}
-}
-
-@Article{einstein1905photoelectriceffect,
-  bibtex_show={true},
-  abbr={Ann. Phys.},
-  title="{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}",
-  author={Albert Einstein},
-  abstract={This is the abstract text.},
-  journal={Ann. Phys.},
-  volume={322},
-  number={6},
-  pages={132--148},
-  year={1905},
-  doi={10.1002/andp.19053220607},
-  award={Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name={Nobel Prize}
-}
-
-@book{przibram1967letters,
-  bibtex_show={true},
-  title={Letters on wave mechanics},
-  author={Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year={1967},
-  publisher={Vision},
-  preview={wave-mechanics.gif},
-  abbr={Vision}
-}

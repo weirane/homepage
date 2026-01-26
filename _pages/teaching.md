@@ -2,11 +2,24 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Materials for courses you taught. Replace this text with your description.
+description:
 nav: true
 nav_order: 6
 ---
 
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+### Teaching assistant
 
-Organize your courses by years, topics, or universities, however you like!
+#### GMU
+
+- Spring 2026: CS 463: Comparative Programming Languages
+- Fall 2025: CS 463: Comparative Programming Languages
+- Summer 2025: CS 330: Formal Methods and Models
+- Spring 2025: CS 463: Comparative Programming Languages<br>
+    🌟 Outstanding Graduate Teaching Assistant
+- Fall 2024: CS 463: Comparative Programming Languages
+- Spring 2024: CS 463: Comparative Programming Languages
+- Fall 2023: CS 463: Comparative Programming Languages
+
+#### UCSD
+
+- Spring 2023: CSE 231: Advanced Compilers
